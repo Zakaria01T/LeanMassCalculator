@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">LeanMass Calculator</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirme_password">Confirme Password</string>
+    <string name="register">Sign Up</string>
+    <string name="full_name">Full Name</string>
+    <string name="login">Sign In</string>
+    <string name="create_account">Not Registred Yet, Sign Up!</string>
+    <string name="logo_desc">Application logo</string>
+    <string name="logout">Logout</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="calculate">Calculate</string>
+    <string name="weight">Weight (kg)</string>
+    <string name="height">Height (cm)</string>
+    <string name="history">History</string>
+    <string name="alreadyhaveit">Already have account? Login</string>
+    <string name="lbmc">Lean Body Mass Calculator</string>
+    <string name="satisfactory_result">Satisfactory Result</string>
+    <string name="result_monitor">Result to monitor</string>
+    <string name="good">✅</string>
+    <string name="kg">-- kg</string>
+    <string name="lbm">Lean Body Mass (LBM)</string>
+    <string name="satisfactoryResult">Satisfactory Result</string>
+    <string name="btnlogoutDesc">Logout</string>
+    <string name="backbtn">Back</string>
+    <string name="lbmh">LBM History</string>
+
+    <string name="history_weight_format">Weight: %s kg</string>
+    <string name="history_height_format">Height: %s cm</string>
+    <string name="history_gender_format">Gender: %s</string>
+    <string name="status_satisfactory">Satisfactory ✅</string>
+    <string name="status_to_monitor">To monitor ⚠️</string>
+
+    <string name="clear_all">Clear All</string>
+    <string name="no_history">No history yet</string>
+</resources>

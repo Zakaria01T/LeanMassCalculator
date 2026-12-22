@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="lbm_norm_homme">38</integer>
+    <integer name="lbm_norm_femme">24</integer>
+</resources>
