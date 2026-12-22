@@ -86,4 +86,3 @@ users/{uid}
 ## Author
 
 **Zakaryae Tiki** ([@Zakaria01T](https://github.com/Zakaria01T))
-Supervised by Pr. Abderrazak Iazzi.
